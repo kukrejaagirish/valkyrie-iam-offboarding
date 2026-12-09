@@ -1,0 +1,35 @@
+{
+  "tenant_name": "acme-zerotrust-clean",
+  "employees": [
+    {
+      "employee_id": "EMP-2001",
+      "full_name": "Meera Joshi",
+      "email": "meera.joshi@acme-zerotrust.io",
+      "department": "Security Operations",
+      "role": "SOC Lead",
+      "status": "active",
+      "allowed_groups": ["soc-analysts", "siem-readonly"]
+    },
+    {
+      "employee_id": "EMP-2002",
+      "full_name": "Arjun Mehta",
+      "email": "arjun.mehta@acme-zerotrust.io",
+      "department": "Finance",
+      "role": "Controller",
+      "status": "terminated",
+      "termination_date": "2026-11-10",
+      "allowed_groups": []
+    },
+    {
+      "employee_id": "EMP-2003",
+      "full_name": "Sana Kapoor",
+      "email": "sana.kapoor@acme-zerotrust.io",
+      "department": "Legal & Compliance",
+      "role": "Privacy Counsel",
+      "status": "transferred",
+      "previous_department": "Engineering",
+      "previous_role": "Backend Engineer",
+      "allowed_groups": ["legal-docs", "compliance-auditors"]
+    }
+  ]
+}

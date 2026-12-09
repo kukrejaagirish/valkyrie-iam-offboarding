@@ -1,0 +1,45 @@
+{
+  "tenant_name": "acme-fintech-prod",
+  "employees": [
+    {
+      "employee_id": "EMP-1001",
+      "full_name": "Rohan Deshmukh",
+      "email": "rohan.deshmukh@acme-fintech.io",
+      "department": "Cloud Infrastructure",
+      "role": "Senior SRE",
+      "status": "terminated",
+      "termination_date": "2026-10-15",
+      "allowed_groups": []
+    },
+    {
+      "employee_id": "EMP-1002",
+      "full_name": "Neha Kulkarni",
+      "email": "neha.kulkarni@acme-fintech.io",
+      "department": "Product Marketing",
+      "role": "Product Marketing Manager",
+      "status": "transferred",
+      "previous_department": "Platform Engineering",
+      "previous_role": "Staff DevOps Engineer",
+      "allowed_groups": ["marketing-users", "slack-general"]
+    },
+    {
+      "employee_id": "EMP-1003",
+      "full_name": "Vikram Nair",
+      "email": "vikram.nair@acme-fintech.io",
+      "department": "Security Engineering",
+      "role": "AppSec Lead",
+      "status": "active",
+      "allowed_groups": ["sec-eng", "github-security-reviewers"]
+    },
+    {
+      "employee_id": "EMP-1004",
+      "full_name": "Ananya Iyer",
+      "email": "ananya.iyer@acme-fintech.io",
+      "department": "Finance",
+      "role": "Payroll Analyst",
+      "status": "terminated",
+      "termination_date": "2026-11-01",
+      "allowed_groups": []
+    }
+  ]
+}

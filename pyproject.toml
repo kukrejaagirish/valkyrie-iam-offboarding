@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "valkyrie-iam-offboarding"
+version = "1.0.0"
+description = "V.A.L.K.Y.R.I.E. — Employee Access Audit & Offboarding Automation System (Joiner-Mover-Leaver IAM Governance + JSON-RPC 2.0 MCP Server)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+    { name = "Mr. Girish Ramesh Kukreja, Cybersecurity Researcher" }
+]
+keywords = ["iam", "offboarding", "jml", "security", "audit", "mcp", "mitre-attack", "zero-trust"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Information Technology",
+    "Intended Audience :: System Administrators",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Security",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/kukrejaagirish/valkyrie-iam-offboarding"
+Repository = "https://github.com/kukrejaagirish/valkyrie-iam-offboarding"
+Author = "https://www.linkedin.com/in/girish-ramesh-kukreja-a12b37365"
+
+[project.scripts]
+valkyrie = "valkyrie_iam.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["valkyrie_iam*"]

@@ -1,0 +1,64 @@
+{
+  "tenant_name": "acme-zerotrust-clean",
+  "accounts": [
+    {
+      "account_id": "entra-u-2001",
+      "provider": "entra_id",
+      "username": "meera.joshi@acme-zerotrust.io",
+      "email": "meera.joshi@acme-zerotrust.io",
+      "employee_id": "EMP-2001",
+      "enabled": true,
+      "groups": ["soc-analysts", "siem-readonly"],
+      "privileges": [],
+      "last_login_days_ago": 1
+    },
+    {
+      "account_id": "okta-00u2002",
+      "provider": "okta",
+      "username": "arjun.mehta",
+      "email": "arjun.mehta@acme-zerotrust.io",
+      "employee_id": "EMP-2002",
+      "enabled": false,
+      "groups": [],
+      "privileges": [],
+      "last_login_days_ago": 35
+    },
+    {
+      "account_id": "gh-sana-2003",
+      "provider": "github",
+      "username": "sana-kapoor-legal",
+      "email": "sana.kapoor@acme-zerotrust.io",
+      "employee_id": "EMP-2003",
+      "enabled": true,
+      "groups": ["legal-docs", "compliance-auditors"],
+      "privileges": [],
+      "last_login_days_ago": 4,
+      "org": "acme-zerotrust"
+    }
+  ],
+  "tokens": [
+    {
+      "token_id": "ghp_clean_2001",
+      "provider": "github",
+      "token_type": "pat",
+      "owner_username": "meera-joshi-soc",
+      "employee_id": "EMP-2001",
+      "status": "active",
+      "age_days": 30,
+      "last_used_days_ago": 2,
+      "scopes": ["read:org"],
+      "org": "acme-zerotrust"
+    },
+    {
+      "token_id": "AKIA2002REVOKED",
+      "provider": "aws_iam",
+      "token_type": "access_key",
+      "owner_username": "arjun.mehta",
+      "employee_id": "EMP-2002",
+      "status": "revoked",
+      "age_days": 120,
+      "last_used_days_ago": 36,
+      "scopes": []
+    }
+  ]
+}

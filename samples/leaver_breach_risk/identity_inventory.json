@@ -1,0 +1,110 @@
+{
+  "tenant_name": "acme-fintech-prod",
+  "accounts": [
+    {
+      "account_id": "entra-u-901",
+      "provider": "entra_id",
+      "username": "rohan.deshmukh@acme-fintech.io",
+      "email": "rohan.deshmukh@acme-fintech.io",
+      "employee_id": "EMP-1001",
+      "enabled": true,
+      "groups": ["Global-Admins", "Azure-Prod-Contributors"],
+      "privileges": ["GlobalAdministrator"],
+      "last_login_days_ago": 4
+    },
+    {
+      "account_id": "okta-00u881a",
+      "provider": "okta",
+      "username": "rohan.deshmukh",
+      "email": "rohan.deshmukh@acme-fintech.io",
+      "employee_id": "EMP-1001",
+      "enabled": true,
+      "groups": ["okta-super-admins", "aws-prod-sso"],
+      "privileges": ["SUPER_ADMIN"],
+      "last_login_days_ago": 7
+    },
+    {
+      "account_id": "U04SLACK991",
+      "provider": "slack",
+      "username": "ananya.iyer",
+      "email": "ananya.iyer@acme-fintech.io",
+      "employee_id": "EMP-1004",
+      "enabled": true,
+      "groups": ["finance-payroll"],
+      "privileges": [],
+      "last_login_days_ago": 12
+    },
+    {
+      "account_id": "aws-iam-neha",
+      "provider": "aws_iam",
+      "username": "neha.kulkarni",
+      "email": "neha.kulkarni@acme-fintech.io",
+      "employee_id": "EMP-1002",
+      "enabled": true,
+      "groups": ["marketing-users"],
+      "privileges": ["AdministratorAccess", "prod-eks-admin"],
+      "last_login_days_ago": 3
+    },
+    {
+      "account_id": "gh-neha-k",
+      "provider": "github",
+      "username": "neha-kulkarni-acme",
+      "email": "neha.kulkarni@acme-fintech.io",
+      "employee_id": "EMP-1002",
+      "enabled": true,
+      "groups": ["platform-admins"],
+      "privileges": ["org:admin"],
+      "last_login_days_ago": 2,
+      "org": "acme-fintech"
+    },
+    {
+      "account_id": "gh-vikram",
+      "provider": "github",
+      "username": "vikram-nair-sec",
+      "email": "vikram.nair@acme-fintech.io",
+      "employee_id": "EMP-1003",
+      "enabled": true,
+      "groups": ["sec-eng", "github-security-reviewers"],
+      "privileges": [],
+      "last_login_days_ago": 1,
+      "org": "acme-fintech"
+    },
+    {
+      "account_id": "aws-svc-deploy-99",
+      "provider": "aws_iam",
+      "username": "svc-legacy-ci-runner",
+      "email": null,
+      "employee_id": null,
+      "enabled": true,
+      "groups": ["ci-deployers"],
+      "privileges": ["PowerUserAccess"],
+      "last_login_days_ago": 19,
+      "is_service_account": true
+    }
+  ],
+  "tokens": [
+    {
+      "token_id": "ghp_pat_99481a",
+      "provider": "github",
+      "token_type": "pat",
+      "owner_username": "rohan-deshmukh-sre",
+      "employee_id": "EMP-1001",
+      "status": "active",
+      "age_days": 210,
+      "last_used_days_ago": 5,
+      "scopes": ["repo", "admin:org"],
+      "org": "acme-fintech"
+    },
+    {
+      "token_id": "AKIAIOSFODNN7EXAMPLE",
+      "provider": "aws_iam",
+      "token_type": "access_key",
+      "owner_username": "vikram.nair",
+      "employee_id": "EMP-1003",
+      "status": "active",
+      "age_days": 185,
+      "last_used_days_ago": 142,
+      "scopes": ["iam:ReadOnly"]
+    }
+  ]
+}
