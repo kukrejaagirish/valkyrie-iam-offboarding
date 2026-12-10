@@ -8,6 +8,8 @@
 [![MCP Server](https://img.shields.io/badge/MCP-JSON--RPC%202.0-8957e5)](valkyrie_iam/mcp_server.py)
 [![MITRE ATT&CK](https://img.shields.io/badge/MITRE%20ATT%26CK-Mapped-d73a4a)](#jml-governance--mitre-attck-rules)
 
+[![V.A.L.K.Y.R.I.E. MCP server – quality and maintenance score on Glama](https://glama.ai/mcp/servers/kukrejaagirish/valkyrie-iam-offboarding/badges/card.svg)](https://glama.ai/mcp/servers/kukrejaagirish/valkyrie-iam-offboarding)
+
 **V.A.L.K.Y.R.I.E.** cross-references authoritative HR roster records (`active`, `terminated`, `transferred`) against identity provider accounts (**Microsoft Entra ID**, **Okta**, **AWS IAM**, **GitHub**, **Slack**) and credential inventories (SSH keys, PATs, API tokens, AWS access keys) to detect Joiner-Mover-Leaver (JML) drift, compute an **IAM Hygiene Score (0–100, A+–F, PASS/BLOCKED)**, and generate ready-to-run deprovisioning playbooks.
 
 ---
@@ -58,7 +60,7 @@ valkyrie scan samples/compliant_tenant
 valkyrie playbook samples/leaver_breach_risk
 
 # JSON output for CI/CD pipelines
-valkyrie scan samples/leaver_breach_risk --json
+valkyrie scan samples/leaver_breach_risk`--json
 
 # Start the JSON-RPC 2.0 stdio MCP server
 valkyrie mcp
